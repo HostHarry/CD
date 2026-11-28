@@ -1,0 +1,18 @@
+[
+  {
+    "sample_id": "774e0aba32c373032065bc8e1ba0e3e5c8bea45648cbfa4a001b4b400a592fbe",
+    "question": "Is there a snowboard in the image?",
+    "image": "images/0dcc39d91764e59e0e01c11b92ec31320f094a87ca2dce5e0c56c4f1a361daf4.jpg",
+    "image_sha256": "0dcc39d91764e59e0e01c11b92ec31320f094a87ca2dce5e0c56c4f1a361daf4",
+    "prompt_sha256": "0c0f20fffd701223ff2aedbbef820ff6bd6ce8445e4b9c88a05f1b34bcb66666",
+    "native_ids_sha256": "7880760cd546ebbcaa14974137ef610a007c04729b79e66e2128aa299379b01c"
+  },
+  {
+    "sample_id": "06b0003aca0be4daa7cc85a7d3fa2361ef64415e7e8bc39f16f6a8ad36e20fef",
+    "question": "Is there a truck in the image?",
+    "image": "images/86d17cae625d00c9e8dfd08f5bf04e1fd66120bd6cde931ebd1e0ef6962affc7.jpg",
+    "image_sha256": "86d17cae625d00c9e8dfd08f5bf04e1fd66120bd6cde931ebd1e0ef6962affc7",
+    "prompt_sha256": "3141ecc8681b78b2b2a512d999cf919b9a121ca3932657c49fac596fd4494ec9",
+    "native_ids_sha256": "19122ed0e3eba64828e0334348afc58fa30eb4737fbd19607e908913d0b44260"
+  }
+]

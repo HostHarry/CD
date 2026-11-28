@@ -1,0 +1,5 @@
+{
+  "length": 256, "steps": 256, "block": 128,
+  "alpha": 1.0, "beta": 0.1, "noise_step": 500,
+  "seed": 20261105
+}

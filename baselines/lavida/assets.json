@@ -1,0 +1,43 @@
+{
+  "models": {
+    "lavida": {
+      "files": {
+        "config.json": "808d09bf5653afe1eb50718f153e591368bd1bbfd6b461f44cb8f403d5e9477a",
+        "generation_config.json": "09fb55fe6a66c91aca925b2dedffd96c185c12fdea50ac0ea802015506e508a1",
+        "model-00001-of-00004.safetensors": "919de7ab41452b50c814de2eb7b17b2ee215bccbf46b202de94804a6218401a6",
+        "model-00002-of-00004.safetensors": "c7bb0adcf0e8ddfa26696e83c4f7a7621ea1adc4cfadad05f29645e150d65c90",
+        "model-00003-of-00004.safetensors": "19f5cf218ae2b179d950647574ca9b1476775b671a266bec8c0afa5c76582b8d",
+        "model-00004-of-00004.safetensors": "f9be0357f8218f79832bc703690000ae694a4559029b0c63c0249c29c35250a0",
+        "model.safetensors.index.json": "e5d24706fe60c70204aff2ea7382dca40f9796aef9fdcea46876f25e2ff63487",
+        "special_tokens_map.json": "e9f1f0f6fa133da3169ae69b1969c51cced047a900050893d7a0711c6bd063aa",
+        "tokenizer.json": "be68475113d6c30e24247fa3f35bf328dad9c80c2f6fb04ced6e77077a0e6977",
+        "tokenizer_config.json": "263c03d3c842a7ea0ed5ab44b471983a5949284b04ef23792a3a08683102c20e",
+        "trainer_state.json": "700cf3e0928bf92c0a98919c8798201553f7bf11a447f309626f2245d3088798"
+      },
+      "repo": "hbXNov/lavida-llada-reason",
+      "revision": "246b218b0444bc9edfd09ab0e05b072db96e5e2a"
+    },
+    "siglip": {
+      "files": {
+        "config.json": "adc04928d8fd19a61822584fe0cf2e813e5ebac17f3e49fb1ea096860ae6457b",
+        "model.safetensors": "ea2abad2b7f8a9c1aa5e49a244d5d57ffa71c56f720c94bc5d240ef4d6e1d94a",
+        "preprocessor_config.json": "f59da2f87c3cd079bd4f8f3037e81b277c60c498e279a8020331f67a5a3157e8",
+        "special_tokens_map.json": "2b6a1ff67a27e0df9ac0c7d93250fc0d87431c7b366b3d5669217104f9088a26",
+        "spiece.model": "1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec",
+        "tokenizer.json": "c6e405cb7c670d56636a9402c81023a55bc6c3c53d89cf02b92f5c5005bfe920",
+        "tokenizer_config.json": "d6423dae508cc3a129d22ea443841c111832a1a73125b8f25ea8736951698bcb"
+      },
+      "repo": "google/siglip-so400m-patch14-384",
+      "revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3"
+    }
+  },
+  "patches": {
+    "lavida-offline-tokenizer.patch": "dab9ccfa44974426e9b6e5ad0ed4914935f1cb8d938ce2cc31951e9dfadb7a58",
+    "lavida-sdpa-mask.patch": "47d7b214ecd96792ac7f0b22a2549500bda9c23dee1991e6590192b3c49c99fa"
+  },
+  "source": {
+    "commit": "24220c0077f403d24ca52968b6a7c55b687d5c2f",
+    "source_hash": "668a75927d1a3c3f813fd5e1a4c58989e71c5a0b92c9bb171700d4b4ea973224",
+    "url": "https://github.com/jacklishufan/LaViDa"
+  }
+}

@@ -1,4 +1,8 @@
-# baselines/ — MMaDA VCD/VIGOR reproduction records
+# baselines/ — VCD/VIGOR adapters and reproduction records
+
+For **LaViDa-LLaDA**, see [lavida/](lavida/README.md): a separate 256/256
+think-prompt adapter, upstream parity tests and a bounded real-model smoke
+test. Its acceptance records are not benchmark scores.
 
 This directory packages the local MMaDA-Baselines work for review and
 reproduction:
